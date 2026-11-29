@@ -60,5 +60,5 @@ Most student wellness applications fail because:
 ---
 
 ## 🚀 Quick Start & Deployment
-- **Live Local Preview:** Open `index.html` in your browser.
+- **🌐 Live Demo:** [Visit MindSpace on Netlify](https://mindspace-punehacks.netlify.app/)
 - **Netlify Ready:** Pre-configured with `netlify.toml` for 1-click deployment via [Netlify Drop](https://app.netlify.com/drop).
